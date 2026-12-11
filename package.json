@@ -21,7 +21,7 @@
     "url": "https://github.com/mattaschmann/opencode-copy-code.git"
   },
   "dependencies": {
-    "@opencode/plugin": "2.2.5"
+    "@opencode/plugin": "2.5.1"
   },
   "peerDependencies": {
     "@opentui/core": ">=0.5.14",
